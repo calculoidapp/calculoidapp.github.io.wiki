@@ -36,6 +36,19 @@ With previous example, it is possible to display one calculator per page. If you
     </body>
     </html>
 
+Advanced setting of calculator via embed code
+---------------------------------------------
+It is possible to configure embedded calculator via embed code.
+
+### List of available options
+* **calcId** - [integer] - ID of calculator you want to load.
+* **apiKey** - [string] - API key of your Calculoid account.
+* **showTitle** - [boolean] - `showTitle:1` will load the calculator with it's title. `showTitle:0` will load the calculator without it's title.
+* **showDescription** - [boolean] - `showDescription:1` will load the calculator with it's description. `showDescription:0` will load the calculator without it's description.
+
+### Example of all available options
+`{calcId:64,apiKey:'your-api-key',showTitle:1,showDescription:0}`
+
 Calculator styling
 ------------------
 Calculator is loaded asynchronously into your website HTML. It become part of your website and it inherits webiste's styling (CSS). That means your font, text color and so on should be the same and the calculator shoud look like it belongs there from the begenning.
