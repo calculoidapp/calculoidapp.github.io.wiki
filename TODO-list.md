@@ -7,3 +7,4 @@
 
 # Done
 - [x] Remove Calculoid signature from emails. (2015-01-05 - 2015-01-05)
+- [x] Redirect after successful submission at Email and Payment field. (2014-12-22 - 2015-01-09)
