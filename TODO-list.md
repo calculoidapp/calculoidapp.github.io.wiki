@@ -5,6 +5,7 @@
 - [ ] Add Delete button to Submissions. (2015-01-05)
 - [ ] Add editable email template to the Payment field. (2015-01-03)
 - [ ] Allow conditions in the formula. (2015-01-09)
+- [ ] Do not strip spaces in prefix and postfix. (2015-01-09)
 
 # Done
 - [x] Remove Calculoid signature from emails. (2015-01-05 - 2015-01-05)
