@@ -7,6 +7,7 @@
 - [ ] Allow conditions in the formula. (2015-01-09)
 - [ ] Do not strip spaces in prefix and postfix. (2015-01-10)
 - [ ] Automatically replace comma with dot in the formula. (2015-01-11)
+- [ ] Set sent from name and make it editable. (2015-01-14)
 
 # Done
 - [x] Remove Calculoid signature from emails. (2015-01-05 - 2015-01-05)
