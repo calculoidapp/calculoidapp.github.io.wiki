@@ -1,5 +1,5 @@
 # To Do
-- [ ] Translatable error and success messages. (2014-11-24)
+- [ ] Translatable error and success messages, button texts. (2014-11-24)
 - [ ] Results in the email display in table instead of list. (2014-11-24)
 - [ ] Make it more obvious for visitors that the calculated result was sent. Often happens that the result is sent twice. (2014-11-24)
 - [ ] Add Delete button to Submissions. (2015-01-05)
