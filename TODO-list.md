@@ -6,9 +6,9 @@
 - [ ] Allow conditions in the formula. (2015-01-09)
 - [ ] Do not strip spaces in prefix and postfix. (2015-01-10)
 - [ ] Automatically replace comma with the dot in the formula. (2015-01-11)
-- [ ] Set the sent from name and make it editable. (2015-01-14)
 
 # Done
+- [x] Set the sent from name and make it editable. (2015-01-14 - 2015-02-24)
 - [x] Add editable email template to the Payment field. (2015-01-03 - 2015-02-24)
 - [x] Translatable button texts. (2014-11-24 - 2015-02-24)
 - [x] Left toolbar hides fields on smaller screens. Mac users have problems with it. (2015-01-15 - 2015-02-24)
