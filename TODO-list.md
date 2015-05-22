@@ -3,11 +3,11 @@
 - [ ] Results in the email display in a table instead of the list. (2014-11-24)
 - [ ] Make it more obvious for visitors that the calculated result was sent. Often happens that the result is sent twice. (2014-11-24)
 - [ ] Add Delete button to Submissions. (2015-01-05)
-- [ ] Allow conditions in the formula. (2015-01-09)
 - [ ] Do not strip spaces in prefix and postfix. (2015-01-10)
 - [ ] Automatically replace comma with the dot in the formula. (2015-01-11)
 
 # Done
+- [x] Allow conditions in the formula. (2015-01-09 - 2015-05-22)
 - [x] Set the sent from name and make it editable. (2015-01-14 - 2015-02-24)
 - [x] Add editable email template to the Payment field. (2015-01-03 - 2015-02-24)
 - [x] Translatable button texts. (2014-11-24 - 2015-02-24)
