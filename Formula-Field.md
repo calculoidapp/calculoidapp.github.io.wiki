@@ -1,6 +1,6 @@
 ## Value variables
 
-If you've ever used Google Spreadsheet or MS Excel, you should be familiar with variables in the formula. In Calculoid formula, there aren't used rows and columns for identification of a value (because there aren't any), but each field has its unique identificator (for example F123). 
+If you've ever used Google Spreadsheet or MS Excel, you should be familiar with variables in the formula. In Calculoid formula, there aren't used rows and columns for identification of a value (because there aren't any), but each field has its unique identifier (for example F123). 
 
 You will use these field IDs instead of actual values. For example, I want to create this formula:
 
@@ -14,7 +14,19 @@ So I create field A, B and C. Doesn't matter what type of the field it is. Each 
 
 The parser accepts a pretty basic grammar. Operators have the normal precidence — f(x,y,z) (function calls), ^ (exponentiation), *, /, and % (multiplication, division, and remainder), and finally +, -, and || (addition, subtraction, and string concatenation) — and bind from left to right (yes, even exponentiation… it’s simpler that way).
 
-There’s also a “,” (comma) operator that concatenates values into an array. It’s mostly useful for passing arguments to functions, since it doesn’t always behave like you would think with regards to multi-dimensional arrays. If the left value is an array, it pushes the right value onto the end of the array, otherwise, it creates a new array “[left, right]“. This makes it impossible to create an array with another array as it’s first element.
+There’s also a “,” (comma) operator that concatenates values into an array. It’s mostly useful for passing arguments to functions, since it doesn't always behave like you would think with regards to multi-dimensional arrays. If the left value is an array, it pushes the right value onto the end of the array, otherwise, it creates a new array “[left, right]“. This makes it impossible to create an array with another array as it’s first element.
+
+Inside the first argument of the if function can be used these operators to compare expressions: 
+- `==`  Equal
+- `!=`  Not equal 
+- `>`   Greater than 
+- `>=`  Greater or equal than 
+- `<`   Less than 
+- `<=`  Less or equal than 
+- `and` Logical AND operator 
+- `or`  Logical OR operator
+
+Example of if function: if(1 and 2 <= 4, 2, 0) + 2 = 4
 
 ## Function operators
 
@@ -40,5 +52,6 @@ The parser has several built-in “functions” that are actually operators. The
 - `pyt(a, b)`	Pythagorean function, i.e. the c in “c2 = a2 + b2“
 - `pow(x, y)`	xy. This is exactly the same as “x^y”. It’s just provided since it’s in the Math object from JavaScript
 - `atan2(y, x)`	arc tangent of x/y. i.e. the angle between (0, 0) and (x, y) in radians.
+- `if(c, a, b)` The condition function where c is condition, a is result if c is true, b is result if c is false
 
 Calculoid uses http://silentmatt.com/javascript-expression-evaluator/ for formula evaluation.
