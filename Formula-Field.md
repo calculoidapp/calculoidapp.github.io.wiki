@@ -26,7 +26,7 @@ Inside the first argument of the if function can be used these operators to comp
 - `and` Logical AND operator 
 - `or`  Logical OR operator
 
-Example of if function: if(1 and 2 <= 4, 2, 0) + 2 = 4
+Example of if function: `if(1 and 2 <= 4, 2, 0) + 2` = 4
 
 ## Function operators
 
