@@ -4,6 +4,6 @@ Shortly, these browsers are supported:
 * Chrome since version 4.0
 * Firefox since version 3.5
 * Opera since version 12.0
-* Internet Explored since version 8.0
+* Internet Explored since version 10.0
 
 [More detailed table of supported browsers](http://caniuse.com/cors)
