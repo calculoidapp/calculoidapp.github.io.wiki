@@ -5,6 +5,7 @@
 - [ ] Add Delete button to Submissions. (2015-01-05)
 - [ ] Do not strip spaces in prefix and postfix. (2015-01-10)
 - [ ] Automatically replace comma with the dot in the formula. (2015-01-11)
+- [ ] Order fields in the email the same as in the calculator. (2015-07-30)
 
 # Done
 - [x] Allow conditions in the formula. (2015-01-09 - 2015-05-22)
