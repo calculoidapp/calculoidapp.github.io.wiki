@@ -6,6 +6,8 @@
 - [ ] Do not strip spaces in prefix and postfix. (2015-01-10)
 - [ ] Automatically replace comma with the dot in the formula. (2015-01-11)
 - [ ] Order fields in the email the same as in the calculator. (2015-07-30)
+- [ ] Hidden fields leave blank space. (2015-08-06)
+- [ ] Format number values in emails. (2015-08-06)
 
 # Done
 - [x] Allow conditions in the formula. (2015-01-09 - 2015-05-22)
