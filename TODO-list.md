@@ -8,6 +8,7 @@
 - [ ] Hidden fields leave blank space. (2015-08-06)
 - [ ] Format number values in emails. (2015-08-06)
 - [ ] Add the Empty function to the formula which will return true if the value is NaN or false. (2015-08-27)
+- [ ] Change color based on a field value. (2015-10-27)
 
 # Done
 - [x] Add Delete button to Submissions. (2015-01-05 - 2015-07-20)
