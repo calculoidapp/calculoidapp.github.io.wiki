@@ -1,5 +1,5 @@
 The Slider field is a great option if you have know the max and the min value for this field. For example if you want to let user select a percentage, you know that the min value is 0 and the max value is 100%.
-
+![Slider Field overview](https://cloud.githubusercontent.com/assets/1235442/11217589/54535178-8d51-11e5-8f24-e2b2bb71bc2e.png)
 This field is a nice interactive element for the whole calculator since it allows the user to drag&drop the pointer or select a value by just one click or touch because this field is optimized for mobile as well.
 
 ### Options
