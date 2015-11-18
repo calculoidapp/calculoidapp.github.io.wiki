@@ -7,10 +7,11 @@
 - [ ] Order fields in the email the same as in the calculator. (2015-07-30)
 - [ ] Hidden fields leave blank space. (2015-08-06)
 - [ ] Format number values in emails. (2015-08-06)
-- [ ] Add the Empty function to the formula which will return true if the value is NaN or false. (2015-08-27)
 - [ ] Change color based on a field value. (2015-10-27)
+- [ ] Option to make a field required. (2015-11-18)
 
 # Done
+- [x] Add the Empty function to the formula which will return true if the value is NaN or false. (2015-08-27 - 2015-11-15)
 - [x] Add Delete button to Submissions. (2015-01-05 - 2015-07-20)
 - [x] Allow conditions in the formula. (2015-01-09 - 2015-05-22)
 - [x] Set the sent from name and make it editable. (2015-01-14 - 2015-02-24)
