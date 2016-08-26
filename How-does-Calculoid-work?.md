@@ -6,7 +6,7 @@ Calculoid consist of 3 separated parts at this moment.
 
 ## 1. Calculoid API
 
-Calculoid API is our pirvate webserver serving data about calculators in JSON format. It uses PHP as programming language and [Joomla Framework](http://framework.joomla.org/) as set of PHP classes helping developer to develop faster, more secure and shortly quality software.
+Calculoid API is our private webserver serving data about calculators in JSON format. It uses PHP as programming language and [Joomla Framework](http://framework.joomla.org/) as set of PHP classes helping developer to develop faster, more secure and shortly quality software.
 
 ## 2. Calculoid.com
 
