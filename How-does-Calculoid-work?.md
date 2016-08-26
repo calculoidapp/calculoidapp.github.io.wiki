@@ -1,7 +1,7 @@
 Calculoid consist of 3 separated parts at this moment.
 
 1. Calculoid API
-2. Calculoid web application at Caluloid.com
+2. Calculoid web application at Calcuoid.com
 3. Calculoid Embed application
 
 ## 1. Calculoid API
